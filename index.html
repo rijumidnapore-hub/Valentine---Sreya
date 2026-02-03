@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Will you be my Valentine?</title>
+  <style>
+    body{
+      margin:0;
+      padding:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffe6f0);
+      overflow:hidden;
+    }
+
+    .box{
+      background:white;
+      padding:30px 20px;
+      border-radius:20px;
+      text-align:center;
+      width:320px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      position:relative;
+    }
+
+    h1{
+      font-size:22px;
+      margin:0 0 10px;
+      color:#ff2e63;
+    }
+
+    p{
+      margin:0 0 18px;
+      color:#333;
+      font-size:15px;
+    }
+
+    .btns{
+      display:flex;
+      justify-content:center;
+      gap:15px;
+      margin-top:10px;
+    }
+
+    button{
+      padding:12px 18px;
+      border:none;
+      border-radius:12px;
+      font-size:16px;
+      cursor:pointer;
+      font-weight:bold;
+      transition:0.2s ease;
+    }
+
+    #yesBtn{
+      background:#ff2e63;
+      color:white;
+    }
+
+    #yesBtn:hover{
+      transform:scale(1.06);
+    }
+
+    #noBtn{
+      background:#ddd;
+      color:#444;
+      position:absolute;
+      left:50%;
+      transform:translateX(-50%);
+      bottom:35px;
+      pointer-events:none; /* ❌ NO cannot be clicked */
+      opacity:0.65;
+    }
+
+    .footer{
+      margin-top:18px;
+      font-size:13px;
+      color:#666;
+    }
+
+    #result{
+      margin-top:18px;
+      font-size:17px;
+      font-weight:bold;
+      color:#ff2e63;
+      display:none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Sreya Dhar 💖</h1>
+    <p>Will you be my Valentine? 🌹</p>
+
+    <div class="btns">
+      <button id="yesBtn">YES 😍</button>
+    </div>
+
+    <button id="noBtn">NO 😤</button>
+
+    <div id="result">Yayyy Sreya Dhar!!! 💖🥺<br>Made with love — Debjit 💌</div>
+
+    <div class="footer">Click YES only 😌</div>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const result = document.getElementById("result");
+
+    yesBtn.addEventListener("click", () => {
+      result.style.display = "block";
+      yesBtn.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
